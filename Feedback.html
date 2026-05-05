@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Simple Input Form</title>
+</head>
+
+<body>
+
+    <h2>Feedback Form</h2>
+
+    <form>
+
+        <!-- Name -->
+        <label>Name:</label><br>
+        <input type="text" name="name" required><br><br>
+
+        <!-- Email -->
+        <label>Email:</label><br>
+        <input type="email" name="email" required><br><br>
+
+        <!-- Phone Number -->
+        <label>Phone Number:</label><br>
+        <input type="tel" name="phone" required><br><br>
+
+        <!-- City Dropdown -->
+        <label>Select City:</label><br>
+        <select name="city" required>
+            <option value="">--Select--</option>
+            <option value="Delhi">Delhi</option>
+            <option value="Lucknow">Lucknow</option>
+            <option value="Jaipur">Jaipur</option>
+            <option value="Goa">Goa</option>
+        </select><br><br>
+
+        <!-- Feedback -->
+        <label>Feedback:</label><br>
+        <textarea name="feedback" rows="5" cols="30" placeholder="Write your feedback here..."></textarea><br><br>
+
+        <!-- Buttons -->
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+
+</html>
